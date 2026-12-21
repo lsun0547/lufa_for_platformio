@@ -1,0 +1,22 @@
+{
+  "name": "LUFA",
+  "version": "1.0.0",
+  "description": "LUFA - the Lightweight USB Framework for AVRs.",
+  "keywords": [
+    "LUFA",
+    "USB",
+    "AVR"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lsun0547/lufa_platformio/"
+  },
+  "frameworks": "*",
+  "platforms": "atmelavr",
+  "build": {
+    "srcDir": ".",
+    "includeDir": ".",
+    "libArchive": false,
+    "extraScript": "lufa_build_filter.py"
+  }
+}
