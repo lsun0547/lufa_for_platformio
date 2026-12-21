@@ -2,7 +2,7 @@
 
 This repository provides [LUFA (Lightweight USB Framework for AVRs)](https://github.com/abcminiuser/lufa) as a PlatformIO-compatible library.
 
-The LUFA directory structure is preserved in its entirety, so all original documentation can still be generated through Doxygen. PlatformIO support is added through a `library.json` manifest and a Python build script that allows projects to specify which LUFA source files should be compiled. These two files are the only changes made to the library.
+The LUFA directory structure is preserved in its entirety, so all original documentation can still be generated through Doxygen. PlatformIO support is added through a `library.json` manifest and a Python build script that allows projects to specify which LUFA source files should be compiled. These are the only additions to the original LUFA repository; all upstream source files and directory structure remain unchanged.
 
 ## Installation
 
@@ -15,9 +15,11 @@ lib_deps =
 
 ## Source filtering
 
-By default, the library includes source files under the `LUFA/` directory and excludes standalone projects, demos, bootloaders, and build tests.
+The `lufa_build_filter` option is implemented by the library's custom build script. It overrides the default source selection and allows projects to compile only the LUFA components they require.
 
-You can override the default source filter by adding `lufa_build_filter` to your `platformio.ini`.
+By default, the library includes files under `LUFA/Common/`, `LUFA/Drivers/`, and `LUFA/Platform/`. Standalone projects, demos, bootloaders, and build tests are excluded.
+
+You can override the default source filter by adding `lufa_build_filter` to your `platformio.ini`. The option accepts PlatformIO source filter syntax.
 
 Here is an example for an HID mouse running on an ATmega16U2 using LUFA:
 
@@ -40,4 +42,10 @@ If no custom filter is specified, the default filter is used.
 
 ## License
 
-See the original LUFA repository for licensing information.
+This package retains the original LUFA library and its licensing terms.
+
+LUFA is Copyright (C) Dean Camera, 2021.
+
+The original LUFA license, including its permission notice and warranty disclaimer, is provided in [`LUFA/license.txt`](LUFA/license.txt).
+
+The PlatformIO integration files (`library.json`, `lufa_build_filter.py`) are additions to the original LUFA repository and are distributed under the same licensing terms.
