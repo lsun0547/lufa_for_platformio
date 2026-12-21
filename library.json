@@ -1,15 +1,19 @@
 {
-  "name": "LUFA",
-  "version": "1.0.0",
-  "description": "LUFA - the Lightweight USB Framework for AVRs.",
+  "name": "LUFA for PlatformIO",
+  "version": "1.0.1",
+  "description": "LUFA (Lightweight USB Framework for AVRs) adapted for PlatformIO",
   "keywords": [
     "LUFA",
     "USB",
-    "AVR"
+    "AVR",
+    "ATmega",
+    "PlatformIO",
+    "HID",
+    "CDC"
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/lsun0547/lufa_platformio/"
+    "url": "https://github.com/lsun0547/lufa_platformio"
   },
   "frameworks": "*",
   "platforms": "atmelavr",

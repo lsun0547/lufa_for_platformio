@@ -26,6 +26,7 @@ if filters:
 else:
     # default: include the LUFA drivers, common headers, platform-specific code, and nothing else
     env.Replace(SRC_FILTER=[
+        "-<*>",
         "+<LUFA/Common/**>",
         "+<LUFA/Drivers/**>",
         "+<LUFA/Platform/**>"

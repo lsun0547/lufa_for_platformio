@@ -10,7 +10,7 @@ Add the repository to your project's `platformio.ini`:
 
 ```ini
 lib_deps =
-    https://github.com/lsun0547/lufa_platformio.git
+    lsun0547/LUFA for PlatformIO
 ```
 
 ## Source filtering
