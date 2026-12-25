@@ -46,6 +46,6 @@ This package retains the original LUFA library and its licensing terms.
 
 LUFA is Copyright (C) Dean Camera, 2021.
 
-The original LUFA license, including its permission notice and warranty disclaimer, is provided in [`LUFA/license.txt`](LUFA/license.txt).
+The original LUFA license, including its permission notice and warranty disclaimer, is provided in [`LUFA/License.txt`](LUFA/License.txt).
 
 The PlatformIO integration files (`library.json`, `lufa_build_filter.py`) are additions to the original LUFA repository and are distributed under the same licensing terms.
